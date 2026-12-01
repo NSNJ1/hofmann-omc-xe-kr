@@ -8,6 +8,8 @@
 - Retained numerical source tables, state-matrix parsers, computational
   checks, selected VASP text outputs, and reduced charge-density data.
 - Added release checks that reject plotting scripts or generated figure trees.
+- Published the archived release under Zenodo version DOI
+  `10.5281/zenodo.24724809`.
 
 ## 1.1.0 - 2026-11-20
 

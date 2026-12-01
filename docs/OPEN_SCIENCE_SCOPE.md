@@ -14,7 +14,9 @@ matrices, and computational analysis code needed to audit the claims are
 retained. Manuscript figures were prepared separately and are not represented
 as code-generated outputs.
 
-The concept DOI, which resolves to the current version and future versions, is
+The current GitHub release is v1.2.0. Its Zenodo version DOI is
+[10.5281/zenodo.24724809](https://doi.org/10.5281/zenodo.24724809); the
+concept DOI is
 [10.5281/zenodo.24377760](https://doi.org/10.5281/zenodo.24377760).
 
 The full v1.0.0 workspace remains in the local archive

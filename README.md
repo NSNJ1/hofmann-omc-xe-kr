@@ -10,7 +10,9 @@ It is that a converged calculation selects one electronic solution, and the
 same state-aware treatment must be applied to both the guest-loaded and
 guest-free cells before a meV-scale adsorption comparison is interpreted.
 
-The archived v1.2.0 release is available through the Zenodo concept DOI
+The current GitHub release is v1.2.0. Its Zenodo version DOI is
+[10.5281/zenodo.24724809](https://doi.org/10.5281/zenodo.24724809); the
+concept DOI for all versions is
 [10.5281/zenodo.24377760](https://doi.org/10.5281/zenodo.24377760).
 
 ## What is included
