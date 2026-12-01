@@ -27,7 +27,3 @@ jobs:
         run: python -m ruff check scripts tests
       - name: Test
         run: python -m pytest -q
-      - name: Regenerate figures
-        run: |
-          python scripts/make_v20_data_figures.py
-          python scripts/make_co3_figures.py

@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.2.0 - 2026-12-02
+
+- Removed plotting scripts and script-generated figure artifacts.
+- Removed plotting dependencies and the CI figure-regeneration step.
+- Clarified that manuscript figures were prepared separately by the author.
+- Retained numerical source tables, state-matrix parsers, computational
+  checks, selected VASP text outputs, and reduced charge-density data.
+- Added release checks that reject plotting scripts or generated figure trees.
+
 ## 1.1.0 - 2026-11-20
 
 - Reduced the public repository from the full historical workspace to 145

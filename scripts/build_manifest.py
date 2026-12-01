@@ -36,7 +36,8 @@ def write_manifest(root: Path, output: Path, include_tiff: bool) -> int:
         f"{sha256(path)}  {path.relative_to(root).as_posix()}"
         for path in files_for_manifest(root, include_tiff)
     ]
-    output.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    with output.open("w", encoding="utf-8", newline="\n") as stream:
+        stream.write("\n".join(lines) + "\n")
     return len(lines)
 
 

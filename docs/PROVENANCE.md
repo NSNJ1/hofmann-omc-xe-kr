@@ -7,7 +7,7 @@ figure-source exports on 2026-11-20. The principal source groups were:
 
 - the final Hofmann calculation closeout tables;
 - the target-family source table and Co3 robustness table;
-- long-form plotting exports used to build the current manuscript figures;
+- long-form numerical exports retained for figure-level traceability;
 - selected complete occupation matrices, parsed state audits, and Co3 DOS;
 - reduced differential-charge-density slices;
 - archived Hofmann `INCAR`, `KPOINTS`, `POSCAR`, and `CONTCAR` files;

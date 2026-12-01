@@ -47,19 +47,19 @@ The long-form columns are:
 Negative values are lower total or adsorption energies. For selectivity,
 `S = Eads(Xe) - Eads(Kr)`, so more negative `S` means stronger Xe preference.
 
-## v20 plotting tables
+## v20 figure-ready numerical tables
 
 Directories:
 
 - `data/source_tables/v20_workdata/`
 - `data/source_tables/v20_origin/`
 
-These are the machine-readable exports used by the released plotting script.
-They include metal/ligand control energies, selectivity changes, volume and
+These machine-readable numerical exports include metal/ligand control
+energies, selectivity changes, volume and
 cell-shape response, cutoff and k-point checks, methyl contact/relaxation
 terms, and guest-sphere reduced-density integrals.
 
-The `v20_origin` directory contains long-form data prepared for plotting. The
+The `v20_origin` directory contains long-form numerical data. The
 `professional_figures_20261026/workdata_v3` source names were normalized to
 `v20_workdata` in this release.
 

@@ -1,7 +1,7 @@
 # Contributing
 
-Small corrections to documentation, parsers, tests, and figure scripts are
-welcome. Please open an issue before changing a published numerical table or
+Small corrections to documentation, parsers, and tests are welcome. Please open
+an issue before changing a published numerical table or
 the interpretation of an electronic-state assignment.
 
 Before submitting a change:

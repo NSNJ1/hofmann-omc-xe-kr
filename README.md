@@ -1,8 +1,8 @@
 # State-aware DFT+U calculations for Xe/Kr separation in Hofmann frameworks
 
-This repository contains the numerical source data, analysis code, selected
-VASP input/output files, and figure-generation scripts associated with a study
-of self-consistent Co 3d occupation-matrix states in
+This repository contains the numerical source data, computational analysis
+utilities, and selected VASP input/output files associated with a study of
+self-consistent Co 3d occupation-matrix states in
 Co(pyz)[M(CN)4] (M = Ni, Pd, Pt) and a second Co-O framework.
 
 The central point is not that one SCF endpoint is "the" energy of a material.
@@ -10,13 +10,12 @@ It is that a converged calculation selects one electronic solution, and the
 same state-aware treatment must be applied to both the guest-loaded and
 guest-free cells before a meV-scale adsorption comparison is interpreted.
 
-The archived v1.1.0 release is available at
-[10.5281/zenodo.24377761](https://doi.org/10.5281/zenodo.24377761).
+The archived v1.2.0 release is available through the Zenodo concept DOI
+[10.5281/zenodo.24377760](https://doi.org/10.5281/zenodo.24377760).
 
 ## What is included
 
-- Processed numerical tables used by the manuscript and the main plotting
-  scripts.
+- Processed numerical tables used in the manuscript analyses.
 - Independent checks of the load-bearing numbers reported in the paper.
 - Occupation-matrix parsing and comparison tools.
 - Representative VASP text inputs and outputs for the second-framework
@@ -24,8 +23,9 @@ The archived v1.1.0 release is available at
 - Representative Hofmann `INCAR`, `KPOINTS`, `POSCAR`, and `CONTCAR` files.
 - Reports describing successful and failed/stalled solver paths.
 - Reduced charge-density slices and their summary table.
-- Publication-quality SVGs and PDFs regenerated from the released source
-  data.
+
+The manuscript figures were prepared separately by the author. This repository
+does not contain plotting code or script-generated publication figures.
 
 ## What is intentionally not included
 
@@ -49,26 +49,12 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 
 python scripts/verify_key_numbers.py --output verification_key_numbers.json
-python scripts/make_v20_data_figures.py
-python scripts/make_co3_figures.py
 python -m pytest
 python scripts/check_release.py
 ```
 
 On Windows PowerShell, activate the environment with
 `.venv\Scripts\Activate.ps1`.
-
-## Reproduce the released figures
-
-The two plotting entry points write to `figures/rebuilt/`:
-
-```bash
-python scripts/make_v20_data_figures.py
-python scripts/make_co3_figures.py
-```
-
-The scripts read only files inside this repository. They do not call VASP and
-do not require access to the original calculation cluster.
 
 ## Verify the numerical claims
 
@@ -87,12 +73,12 @@ Co3-squarate state separations from the released tables.
 | `data/source_tables/hofmann_closeout/` | Final Hofmann energy, state, convergence, and selectivity tables |
 | `data/source_tables/hofmann_figure_20261025/` | Machine-readable source table for the target-family figure |
 | `data/source_tables/v20_workdata/` | Figure-ready chemical-control, resolution, and cell-response tables |
-| `data/source_tables/v20_origin/` | Long-form plotting exports for the v20 figure set |
+| `data/source_tables/v20_origin/` | Long-form numeric exports retained for traceability |
 | `data/source_tables/co3/` | Co3-squarate matrices, state distances, DOS, and gate reports |
 | `data/raw_text_outputs/co3/` | Selected VASP text outputs for the Co3-squarate calculations |
 | `data/inputs/hofmann_archive/` | Archived Hofmann VASP input and relaxed-structure text files |
 | `data/charge_density/` | Reduced differential-density slices and integral summary |
-| `scripts/` | Parsers, numerical verification, plotting, and release checks |
+| `scripts/` | Parsers, numerical verification, and release checks |
 | `docs/` | Data dictionary, numerical scope, provenance, and VASP notes |
 | `tests/` | Regression tests for the released numbers and parsers |
 

@@ -7,14 +7,14 @@ exceeds the minimum journal requirement in two ways:
    rather than described only at a high level;
 2. the same repository state is archived with a version-specific DOI.
 
-The v1.1.0 public release does not attempt to mirror every byte of the
+The v1.2.0 public release does not attempt to mirror every byte of the
 calculation workspace. Large restart/volumetric files and licensed software
 are omitted, while the numerical tables, selected endpoint outputs, state
-matrices, and figure-generation code needed to audit the claims are retained.
+matrices, and computational analysis code needed to audit the claims are
+retained. Manuscript figures were prepared separately and are not represented
+as code-generated outputs.
 
-The version-specific DOI is
-[10.5281/zenodo.24377761](https://doi.org/10.5281/zenodo.24377761). The
-concept DOI, which resolves to future versions, is
+The concept DOI, which resolves to the current version and future versions, is
 [10.5281/zenodo.24377760](https://doi.org/10.5281/zenodo.24377760).
 
 The full v1.0.0 workspace remains in the local archive

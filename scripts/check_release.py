@@ -31,6 +31,13 @@ FORBIDDEN_NAMES = {
     "CHGCAR",
     "OCCMATRIX.old",
 }
+FORBIDDEN_RELATIVE = {
+    "scripts/make_co3_figures.py",
+    "scripts/make_v20_data_figures.py",
+}
+FORBIDDEN_PREFIXES = {
+    "figures/rebuilt/",
+}
 
 
 def sha256(path: Path) -> str:
@@ -110,6 +117,10 @@ def main() -> int:
         relative = path.relative_to(root).as_posix()
         if path.name in FORBIDDEN_NAMES or path.name.startswith("POTCAR."):
             issues.append(f"forbidden file: {relative}")
+        if relative in FORBIDDEN_RELATIVE or any(
+            relative.startswith(prefix) for prefix in FORBIDDEN_PREFIXES
+        ):
+            issues.append(f"forbidden plotting artifact: {relative}")
         if path.stat().st_size > 95 * 1024 * 1024:
             issues.append(f"file exceeds GitHub's 95 MiB safety limit: {relative}")
         if path.resolve() == Path(__file__).resolve() or not is_probably_text(path):

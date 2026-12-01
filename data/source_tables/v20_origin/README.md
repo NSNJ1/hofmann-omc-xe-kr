@@ -1,7 +1,7 @@
 # ZJU74 v18 Origin-ready data
 
-This folder contains corrected, plotting-oriented tables. It does not modify the
-original source data or figures.
+This folder contains corrected, figure-ready numerical tables. It does not
+modify the original source data or figures.
 
 ## Important correction
 
@@ -15,8 +15,8 @@ The manuscript and surviving source table give:
 
 The old `fig5_graft.csv` stores -14.30 and -32.57 in the column named
 `S_graft_meV`. Those two numbers are S values from the source notes, not the
-frozen methyl terms. The old plotting script then draws them as negative bars,
-which cannot produce the displayed net +29.1 meV. Do not reuse that panel.
+invalid frozen methyl terms. Treating them as negative methyl-contact bars
+cannot produce the displayed net +29.1 meV. Do not reuse that panel.
 
 Use `fig4a_methyl_waterfall.csv`, which has explicit start and end coordinates
 for a waterfall plot.
