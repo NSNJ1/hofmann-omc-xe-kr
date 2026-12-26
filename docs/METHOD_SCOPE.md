@@ -10,8 +10,13 @@
   in the other tested metal/gas environments.
 - Matching the guest-free calculation within that target family changes the
   net adsorption energy much less than the raw loaded-cell energy shift.
-- Two control definitions place the Pd/Pt selectivity response in the
-  approximately 9-14 meV range.
+- Relative to the same cross-gas Reference, the Ni–Kr target shifts Pd/Pt
+  selectivity by +9.0814/+8.8341 meV. The Pd–Kr target shifts it by
+  +18.2544/+17.7618 meV. The host term accounts for 94.3–97.0% of
+  these four shifts. Ni shows partial cancellation.
+- The largest displacement involves equatorial cyanide N. The path
+  interpolates all host coordinates at 0 K. It does not isolate one
+  atomic contribution or establish a common-start relaxation mechanism.
 - The Co3-squarate calculations preserve two distinct matrix solutions in
   selected settings, while the single-site adsorption pilot remains below
   the local resolution boundary.

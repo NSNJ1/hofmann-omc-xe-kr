@@ -5,15 +5,21 @@ utilities, and selected VASP input/output files associated with a study of
 self-consistent Co 3d occupation-matrix states in
 Co(pyz)[M(CN)4] (M = Ni, Pd, Pt) and a second Co-O framework.
 
-The central point is not that one SCF endpoint is "the" energy of a material.
-It is that a converged calculation selects one electronic solution, and the
-same state-aware treatment must be applied to both the guest-loaded and
-guest-free cells before a meV-scale adsorption comparison is interpreted.
+## Branch-resolved Xe/Kr selectivity
 
-The current GitHub release is v1.2.0. Its Zenodo version DOI is
-[10.5281/zenodo.24724809](https://doi.org/10.5281/zenodo.24724809); the
-concept DOI for all versions is
-[10.5281/zenodo.24377760](https://doi.org/10.5281/zenodo.24377760).
+The production defaults for Kr and Xe in Pd and Pt select different Co 3d
+branches. For comparable adsorption energies, we tracked the same branch
+across both gases using the full spin-up and spin-down matrices.
+
+Start with [the consistent data](data/branch_response/README.md) and run
+`python scripts/verify_branches.py`. All branches tested favor Xe. The Xe
+preference order changes from Pd > Ni > Pt at Reference to Ni > Pd > Pt
+for each of the two target branches.
+
+The v1.3.0 data and verification code are available in the
+[GitHub release](https://github.com/NSNJ1/hofmann-omc-xe-kr/releases/tag/v1.3.0).
+The [Zenodo v1.2.0 record](https://doi.org/10.5281/zenodo.24724809) predates these data.
+The [concept DOI](https://doi.org/10.5281/zenodo.24377760) identifies the archive series.
 
 ## What is included
 
@@ -36,10 +42,6 @@ does not contain plotting code or script-generated publication figures.
 - `WAVECAR` files and the full 3D `CHGCAR` volume files. The reduced 120 x 120
   charge-density slices and their integral table are provided instead.
 - Third-party papers, templates, or licensed software.
-
-The full historical workspace from the superseded v1.0.0 release is retained
-locally at `E:\git\hofmann-omc-xe-kr-full-v1.0.0`. The public repository is
-the curated v1.1.0 release.
 
 ## Quick start
 
@@ -64,7 +66,8 @@ On Windows PowerShell, activate the environment with
 python scripts/verify_key_numbers.py --output verification_key_numbers.json
 ```
 
-This recomputes the state-dependent selectivity shifts, the complex/bare
+The current result is in `branch_response_v1_3`. The separate historical
+section preserves the earlier mixed-endpoint audit, the complex/bare
 energy cancellation, the 650 eV energy checks, and the selected
 Co3-squarate state separations from the released tables.
 
@@ -72,7 +75,8 @@ Co3-squarate state separations from the released tables.
 
 | Path | Contents |
 |---|---|
-| `data/source_tables/hofmann_closeout/` | Final Hofmann energy, state, convergence, and selectivity tables |
+| `data/branch_response/` | Current tables, placement of cyanide and pyrazine atoms, paired matrices, energy profiles and pawEDA |
+| `data/source_tables/hofmann_closeout/` | Historical Hofmann energy, state, convergence, and selectivity tables |
 | `data/source_tables/hofmann_figure_20261025/` | Machine-readable source table for the target-family figure |
 | `data/source_tables/v20_workdata/` | Figure-ready chemical-control, resolution, and cell-response tables |
 | `data/source_tables/v20_origin/` | Long-form numeric exports retained for traceability |
@@ -86,9 +90,8 @@ Co3-squarate state separations from the released tables.
 
 ## Scientific scope
 
-The adsorption ranking result is limited to the tested Hofmann family. The
-Pd/Pt response is reported as a Ni-Kr target-family response, not as exact
-cross-metal identity of complete 5 x 5 matrices. The second Co-O framework
+The adsorption ranking result is limited to the tested Hofmann family. Target names identify
+the source of each occupation matrix. The matrices can vary across metals. The second Co-O framework
 tests state existence and protocol sensitivity; its single-site adsorption
 pilot does not establish a second material ranking.
 

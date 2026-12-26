@@ -1,0 +1,10 @@
+metal,environment,S_initial_meV,DeltaS_vs_H_initial_meV,DeltaS_vs_H_sameISMEAR0_meV,primary_use,secondary_use
+Pd,H,-71.11797999998633,,,canonical_consistent_Reference,
+Pd,Me-pyz,-41.937489999998945,29.180500000023812,34.24534000001245,primary_exact_environment,historical_mixed_baseline_audit_only
+Pd,F4-pyz,-56.361990000017215,14.756000000005542,19.820950000024595,primary_exact_environment,historical_mixed_baseline_audit_only
+Pt,H,-59.783230000011585,,,canonical_consistent_Reference,
+Pt,Me-pyz,-11.195869999984154,48.58773000000838,53.96088000003374,primary_exact_environment,historical_mixed_baseline_audit_only
+Pt,F4-pyz,-45.54906999998235,14.234530000010182,19.607680000035543,primary_exact_environment,historical_mixed_baseline_audit_only
+Ni,H,-68.18604999999796,,,canonical_consistent_Reference,
+Ni,Me-pyz,-53.84975999998102,14.336530000036873,14.336290000045437,primary_exact_environment,historical_baseline_audit_only
+Ni,F4-pyz,-65.42338999999612,2.762900000021773,2.7629700000204593,primary_exact_environment,historical_baseline_audit_only

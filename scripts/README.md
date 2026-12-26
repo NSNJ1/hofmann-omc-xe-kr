@@ -2,6 +2,7 @@
 
 | Script | Purpose |
 |---|---|
+| `verify_branches.py` | Reconstruct the v1.3.0 geometry, matrix, energy, and path comparisons |
 | `verify_key_numbers.py` | Recompute the reported energy and selectivity checks |
 | `extract_occupation_matrix.py` | Parse the final spin-up/down 5 x 5 matrix from an `OUTCAR` |
 | `compare_occupation_matrices.py` | Compare complete matrices, spectra, and Frobenius distances |

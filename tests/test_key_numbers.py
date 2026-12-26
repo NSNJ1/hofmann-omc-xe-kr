@@ -17,7 +17,11 @@ def test_key_numbers() -> None:
         text=True,
     )
     report = json.loads(result.stdout)
-    claims = report["merged_jctc_claims"]
+    current = report["branch_response_v1_3"]
+    assert current["host_fraction_Pd_Pt_percent"] == [94.309, 96.986]
+    assert current["spin_matrix_pairs"] == 115
+    assert current["branch_shifts_meV"]["Pt / Ni–Kr target"] == 8.83414
+    claims = report["historical_v1_2_audit_mixed_controls_excluded"]
     co3 = report["co3_second_framework"]
 
     assert claims["occupation_state_selectivity_order"]["control"] == ["Pd", "Ni", "Pt"]

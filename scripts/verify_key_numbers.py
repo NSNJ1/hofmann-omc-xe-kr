@@ -170,7 +170,10 @@ def main() -> int:
     co3_control_path = repo / "data" / "source_tables" / "co3" / "CONTROL_LOW_POSTRELAX_GATE.json"
     co3_control = json.loads(co3_control_path.read_text(encoding="utf-8"))
 
+    from verify_branches import verify
+
     report: dict[str, Any] = {
+        "branch_response_v1_3": verify(),
         "sources": {
             "standard_selectivity": (closeout / "standard_selectivity.csv")
             .relative_to(repo)
@@ -181,7 +184,7 @@ def main() -> int:
             "highcut_Mx": (closeout / "highcut_Mx_eads_20261022.csv").relative_to(repo).as_posix(),
             "co3_control_gate": co3_control_path.relative_to(repo).as_posix(),
         },
-        "merged_jctc_claims": {
+        "historical_v1_2_audit_mixed_controls_excluded": {
             "occupation_state_selectivity_order": ranking,
             "Mx_minus_control_selectivity_meV": selectivity_state_shift,
             "Mx_minus_same_protocol_control_selectivity_meV": (selectivity_same_protocol_control),

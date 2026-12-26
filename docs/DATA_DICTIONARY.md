@@ -2,7 +2,11 @@
 
 All files are UTF-8 text unless noted otherwise.
 
-## Hofmann closeout tables
+## Current branch comparison
+
+See [v1.3.0 data and definitions](../data/branch_response/README.md).
+
+## Historical Hofmann closeout tables
 
 Directory: `data/source_tables/hofmann_closeout/`
 
@@ -27,8 +31,8 @@ Important units:
 - diagonal L1 values are not complete-matrix distances.
 
 `eads_meV` and `same_protocol_eads_meV` represent two control definitions. Do
-not treat them as duplicate measurements of one quantity. The manuscript
-reports the resulting ranges rather than a single universal shift.
+not treat them as duplicate measurements of one quantity. The historical Pd/Pt
+same-protocol control mixes two branches and is excluded from the current result.
 
 ## Target-family figure data
 

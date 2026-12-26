@@ -1,0 +1,10 @@
+part,label,value_1,value_2,unit
+a,Pd–Xe,9.02,,micro-eV
+a,Pd–Kr,10.4,,micro-eV
+a,Pt–Xe,9.37,,micro-eV
+a,Pt–Kr,11.47,,micro-eV
+a,Ni–Xe,-1.17,,micro-eV
+a,Ni–Kr,-0.29,,micro-eV
+b,Ni–Kr target,2.24,2.45,1e-4 Frobenius
+b,Pd–Kr target,1.0,2.0,1e-4 Frobenius
+b,Alternate state,7.42,5.83,1e-4 Frobenius

@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.0 - 2026-12-26
+
+- Track the same electronic branch for both guests and separate historical mixed controls.
+- Identify the equatorial donors and neighboring carbon atoms as bridging cyanide.
+- Add 115 pairs of spin matrices, 22 pawEDA cases, six host geometries, path fits and ligand controls.
+- Reconstruct the main numerical results from the new data during testing.
+
 ## 1.2.0 - 2026-12-02
 
 - Removed plotting scripts and script-generated figure artifacts.

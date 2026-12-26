@@ -5,9 +5,9 @@ abstract: "Source data, VASP text outputs, parsers, and numerical checks for a s
 authors:
   - family-names: "Fang"
     given-names: "Tianxiang"
-version: 1.2.0
-date-released: 2026-12-02
-doi: "10.5281/zenodo.24724809"
+version: 1.3.0
+date-released: 2026-12-26
+url: "https://github.com/NSNJ1/hofmann-omc-xe-kr/releases/tag/v1.3.0"
 license: MIT
 repository-code: "https://github.com/NSNJ1/hofmann-omc-xe-kr"
 keywords:
