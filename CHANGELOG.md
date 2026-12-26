@@ -6,6 +6,8 @@
 - Identify the equatorial donors and neighboring carbon atoms as bridging cyanide.
 - Add 115 pairs of spin matrices, 22 pawEDA cases, six host geometries, path fits and ligand controls.
 - Reconstruct the main numerical results from the new data during testing.
+- Archive the source ZIP and verification JSON on Zenodo under version DOI
+  [10.5281/zenodo.25654165](https://doi.org/10.5281/zenodo.25654165).
 
 ## 1.2.0 - 2026-12-02
 
